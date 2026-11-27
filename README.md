@@ -44,3 +44,11 @@ npx @modelcontextprotocol/inspector@latest uv run roller-mcp-server
 | Tool                  | Description                                                                                                 |
 | --------------------- | ----------------------------------------------------------------------------------------------------------- |
 | `roller_authenticate` | Gets and caches a ROLLER access token. Other tools reuse it automatically and refresh it before it expires. |
+
+## License
+
+MIT
+
+---
+
+Not affiliated with or endorsed by ROLLER.

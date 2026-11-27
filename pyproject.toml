@@ -36,3 +36,6 @@ quote-style = "double"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+license = "MIT"
+license-files = ["LICENSE"]
